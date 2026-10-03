@@ -1,0 +1,4 @@
+interface:
+  display_name: "ESP32 Freertos"
+  short_description: "Design, review, and troubleshoot concurrent code on the…"
+  default_prompt: "Use $esp32-freertos to help with my current task: Design, review, and troubleshoot concurrent code on the ESP-IDF FreeRTOS variant (IDF FreeRTOS, a modified Vanilla FreeRTOS v10.5.1 kernel as of 2026-09-02) — task creation…"

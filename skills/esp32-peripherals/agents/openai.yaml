@@ -1,0 +1,4 @@
+interface:
+  display_name: "ESP32 Peripherals"
+  short_description: "Choose and wire ESP-IDF peripheral drivers for GPIO, I2C, SPI…"
+  default_prompt: "Use $esp32-peripherals to help with my current task: Choose and wire ESP-IDF peripheral drivers for GPIO, I2C, SPI, UART, ADC, PWM (LEDC), and RMT — when to use each peripheral, the v6.x new-style componentized driver direction…"

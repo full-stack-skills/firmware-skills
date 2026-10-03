@@ -1,0 +1,4 @@
+interface:
+  display_name: "ESP32 Secureboot"
+  short_description: "Plan and rehearse ESP32 Secure Boot v2 and Flash Encryption…"
+  default_prompt: "Use $esp32-secureboot to help with my current task: Plan and rehearse ESP32 Secure Boot v2 and Flash Encryption for production ESP32 firmware — SBv2 facts (RSA-3072 public-key digest burned into eFuse, write-protected but not…"

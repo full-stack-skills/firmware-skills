@@ -1,0 +1,4 @@
+interface:
+  display_name: "Openwrt Amlogic Remake"
+  short_description: "Rebuild an OpenWrt armsr/armv8 rootfs.tar.gz into bootable…"
+  default_prompt: "Use $openwrt-amlogic-remake to help with my current task: Rebuild an OpenWrt armsr/armv8 rootfs.tar.gz into bootable images for Amlogic/Rockchip/Allwinner TV boxes and SBCs using the ophub amlogic-s9xxx-openwrt remake pipeline…"

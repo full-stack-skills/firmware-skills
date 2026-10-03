@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fw Core"
+  short_description: "Route any embedded-firmware task to the right specialized…"
+  default_prompt: "Use $fw-core to help with my current task: Route any embedded-firmware task to the right specialized skill in this pack — OpenWrt Linux gateway firmware (image build, Amlogic box remake, procd init, uci-defaults, storage…"

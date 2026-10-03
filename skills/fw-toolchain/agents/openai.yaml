@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fw Toolchain"
+  short_description: "Decide who hosts the cross-toolchain for firmware builds and…"
+  default_prompt: "Use $fw-toolchain to help with my current task: Decide who hosts the cross-toolchain for firmware builds and pin its version across the three toolchain families — OpenWrt userland cross builds (aarch64-unknown-linux-musl…"

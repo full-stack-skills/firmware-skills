@@ -1,0 +1,4 @@
+interface:
+  display_name: "Openwrt Uci Defaults"
+  short_description: "Author idempotent first-boot configuration for OpenWrt images…"
+  default_prompt: "Use $openwrt-uci-defaults to help with my current task: Author idempotent first-boot configuration for OpenWrt images via /etc/uci-defaults scripts, and choose between uci-defaults deltas and preseeded final /etc/config files."

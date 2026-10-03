@@ -1,0 +1,4 @@
+interface:
+  display_name: "Openwrt Serial Recovery"
+  short_description: "Triage and recover Amlogic-based TV-box devices (e.g"
+  default_prompt: "Use $openwrt-serial-recovery to help with my current task: Triage and recover Amlogic-based TV-box devices (e.g."

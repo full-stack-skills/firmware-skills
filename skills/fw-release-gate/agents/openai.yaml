@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fw Release Gate"
+  short_description: "Operate the firmware release gate — naming and versioning with…"
+  default_prompt: "Use $fw-release-gate to help with my current task: Operate the firmware release gate — naming and versioning with SemVer plus channel/watermark fields (five-segment image-name pattern 提炼自 TinyNAS 实践 openwrt_<brand>-<tier>-<device>…"

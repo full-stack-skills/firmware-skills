@@ -1,0 +1,4 @@
+interface:
+  display_name: "ESP32 OTA"
+  short_description: "Design and troubleshoot ESP-IDF OTA firmware update for ESP32…"
+  default_prompt: "Use $esp32-ota to help with my current task: Design and troubleshoot ESP-IDF OTA firmware update for ESP32 — dual OTA app slots (ota_0/ota_1) + otadata partition prerequisites with a minimal partitions CSV template, the…"

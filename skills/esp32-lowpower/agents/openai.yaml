@@ -1,0 +1,4 @@
+interface:
+  display_name: "ESP32 Lowpower"
+  short_description: "Design and troubleshoot ESP32 low-power sleep strategies on…"
+  default_prompt: "Use $esp32-lowpower to help with my current task: Design and troubleshoot ESP32 low-power sleep strategies on ESP-IDF — light-sleep vs deep-sleep selection, the six deep-sleep wakeup sources documented in the dated baseline (RTC…"

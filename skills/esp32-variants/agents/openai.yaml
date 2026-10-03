@@ -1,0 +1,4 @@
+interface:
+  display_name: "ESP32 Variants"
+  short_description: "Select the right ESP32-family chip for a project — compare…"
+  default_prompt: "Use $esp32-variants to help with my current task: Select the right ESP32-family chip for a project — compare architecture (Xtensa LX6/LX7 vs RISC-V), core count, and Wi-Fi / BLE / 802.15.4 radio capabilities across ESP32, S2…"

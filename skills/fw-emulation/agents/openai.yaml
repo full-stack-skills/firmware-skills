@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fw Emulation"
+  short_description: "\"Verify firmware without hardware at two honest levels…"
+  default_prompt: "Use $fw-emulation to help with my current task: \"Verify firmware without hardware at two honest levels — host-level unit tests with mocked device boundaries (OpenWrt userland scripts driven through env-var fixture injection…"

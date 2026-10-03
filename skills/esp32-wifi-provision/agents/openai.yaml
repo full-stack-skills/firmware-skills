@@ -1,0 +1,4 @@
+interface:
+  display_name: "ESP32 Wifi Provision"
+  short_description: "Choose and implement ESP32 Wi-Fi provisioning with ESP-IDF…"
+  default_prompt: "Use $esp32-wifi-provision to help with my current task: Choose and implement ESP32 Wi-Fi provisioning with ESP-IDF — method selection across the four official approaches (Unified Provisioning over SoftAP/BLE transports with Security…"

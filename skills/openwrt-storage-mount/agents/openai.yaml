@@ -1,0 +1,4 @@
+interface:
+  display_name: "Openwrt Storage Mount"
+  short_description: "Explain and configure OpenWrt block-device storage: hot-plug…"
+  default_prompt: "Use $openwrt-storage-mount to help with my current task: Explain and configure OpenWrt block-device storage: hot-plug auto-mount for USB disks, fstab UCI generation via block detect, the hotplug event flow (kernel uevent → procd…"

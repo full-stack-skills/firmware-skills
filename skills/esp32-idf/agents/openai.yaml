@@ -1,0 +1,4 @@
+interface:
+  display_name: "ESP32 Idf"
+  short_description: "Scaffold, port, configure, build, and flash ESP-IDF projects…"
+  default_prompt: "Use $esp32-idf to help with my current task: Scaffold, port, configure, build, and flash ESP-IDF projects for the ESP32 family — idf.py workflow (create-project/set-target/menuconfig/build/flash/monitor), sdkconfig…"

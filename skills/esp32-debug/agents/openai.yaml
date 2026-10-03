@@ -1,0 +1,4 @@
+interface:
+  display_name: "ESP32 Debug"
+  short_description: "Debug crashes and resets on ESP32 with ESP-IDF — a debug-means…"
+  default_prompt: "Use $esp32-debug to help with my current task: Debug crashes and resets on ESP32 with ESP-IDF — a debug-means matrix (JTAG/OpenOCD with ESP-Prog — classic ESP32 has no built-in USB-Serial/JTAG and does NOT support SWD…"

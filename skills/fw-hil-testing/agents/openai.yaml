@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fw Hil Testing"
+  short_description: "Run hardware-in-the-loop (HIL) acceptance as the…"
+  default_prompt: "Use $fw-hil-testing to help with my current task: Run hardware-in-the-loop (HIL) acceptance as the evidence-chain hub of this pack — instantiate an Evidence Contract matrix (验收项/前置条件/操作/观察手段/预期/证据形式 covering 上电启动, 核心功能, 异常路径 断电/断…"
